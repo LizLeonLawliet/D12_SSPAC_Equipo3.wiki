@@ -2,8 +2,11 @@
 
 **Prof.** López Arce Delgado Jorge Ernesto
 
+
 **SECCÓN:** D12
+
 **EQUIPO:** 3
+
 **Team members:**
 1. David Isaac De la Cruz Castillo
 1. Lizbeth Araceli Leon Garcia
