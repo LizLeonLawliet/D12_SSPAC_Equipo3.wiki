@@ -1,4 +1,5 @@
 **_Seminario de Solución de Problemas de Arquitectura de Computadoras_**
+
 **Prof.** López Arce Delgado Jorge Ernesto
 
 **SECCÓN:** D12
