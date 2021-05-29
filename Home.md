@@ -3,11 +3,11 @@
 **Prof.** López Arce Delgado Jorge Ernesto
 
 
-**SECCÓN:** D12
+**Sección:** D12
 
-**EQUIPO:** 3
+**Equipo:** 3
 
-**Team members:**
+**Integrantes:**
 1. David Isaac De la Cruz Castillo
 1. Lizbeth Araceli Leon Garcia
 1. Michael Yael Salas Luna
