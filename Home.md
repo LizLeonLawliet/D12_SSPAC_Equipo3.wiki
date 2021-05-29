@@ -1,5 +1,3 @@
-Welcome to the D12_SSPAC_Equipo3 wiki!
-
 **_Seminario de Solución de Problemas de Arquitectura de Computadoras_**
 **Prof.** López Arce Delgado Jorge Ernesto
 
