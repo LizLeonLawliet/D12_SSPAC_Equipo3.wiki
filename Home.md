@@ -9,5 +9,5 @@
 
 **Integrantes:**
 1. David Isaac De la Cruz Castillo
-1. Lizbeth Araceli Leon Garcia
+1. Lizbeth Araceli León García
 1. Michael Yael Salas Luna
